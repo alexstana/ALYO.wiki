@@ -3,8 +3,8 @@
 1.2 Upload poze  
 1.3 Vizualizare poze (+- Watermark)  
 1.3 User Management:  
--admin
--poweruser(aka VIP)
+-admin  
+-poweruser(aka VIP)  
 -fotograf  
 -client  
 1.5 Portofoliu Fotograf  
