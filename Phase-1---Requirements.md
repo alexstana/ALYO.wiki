@@ -4,7 +4,7 @@
 1.3 Vizualizare poze (+- Watermark)  
 1.3 User Management:  
 - Admin  
-- Power user(aka VIP)  
+- Power user(aka VIP)   
 - Fotograf  
 1.4 Client  
 1.5 Portofoliu Fotograf  
