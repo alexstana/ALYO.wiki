@@ -19,6 +19,9 @@
 2.4 Database communication  
   
 # 3. Database model  
+-user
+-fotograf
+-poze
 
 
 
